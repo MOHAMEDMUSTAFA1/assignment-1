@@ -1,0 +1,205 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(241, 245, 249);
+}
+.div1{
+
+width: 50%;
+text-align: center;
+background-color: rgb(24, 73, 123);
+margin:0px auto 15px;
+padding:25px 0px;
+border-radius: 25px;
+color: aliceblue;
+}
+.div1 p
+{
+
+color: rgb(203, 213, 225);
+
+}
+.color{
+margin:0px 15px ;
+border: 0;
+    border-top: 1px solid rgb(226, 232, 240);
+}
+a {
+    text-decoration: none;
+}
+.dis-ankor{
+display: inline-block;
+background-color: rgb(42, 88, 135);
+
+margin: 8x 8px;
+padding:10px 10px ;
+border-radius: 20px;
+}
+.div2{
+  background-color: rgb(255, 255, 255);
+width: 50%;
+margin: auto;
+padding:25px 0px;
+border-radius: 25px;
+margin:0px auto 15px;
+}
+
+.font-h2{
+    margin-top:5px ;
+margin-left: 15px;
+margin-bottom: 20px;
+color: rgb(30, 78, 121);
+}
+.div2 .img-r img{
+width: 140px;
+height: 140px;
+    border-radius: 50%;
+   margin-left: 10px;
+   margin-right: 10px;
+   margin-top: 10px;
+}
+.dis{
+    display: inline-block;
+    vertical-align: top;
+}
+.div2 .p-space{
+
+margin-bottom: 19px;
+
+}
+.div2 .dis-ankor{
+    display: inline-block;
+background-color: rgb(53, 112, 172);
+
+margin: 8px 8px;
+padding:20px 15px ;
+border-radius: 10px;
+}
+.div3{
+  background-color: rgb(255, 255, 255);
+width: 50%;
+margin: auto;
+padding:25px 0px;
+border-radius: 25px;
+margin:0px auto 15px;
+
+}
+.div3-p{
+
+margin-top:25px ;
+margin-left: 15px;
+margin-bottom: 20px;
+ vertical-align: top;
+
+}
+.d-size{
+    background-color:rgba(240, 248, 255, 0.781);
+    display: inline-block;
+
+ vertical-align: top;
+   width: 22.4%;
+    padding: 10px;
+    vertical-align: top;
+    border-radius: 12px;
+}
+.d-size h3{
+
+margin-top:2px;
+color:rgb(45, 99, 248);
+
+
+}
+
+
+#div3-1
+{
+    margin:10px 5px 15px 30px ;
+}
+#div3-2
+{
+    margin:10px 5px 15px 5px ;
+}
+#div3-3
+{
+    margin:10px 5px 15px 5px ;
+}
+#div3-4
+{
+    margin:10px 10px 15px 5px ;
+}
+.all-d{
+
+    margin: 0px 50px;
+}
+.div4{
+     background-color: rgb(255, 255, 255);
+width: 50%;
+margin: auto;
+padding:25px 0px;
+border-radius: 25px;
+margin:0px auto 15px;
+
+}
+.img-4{
+
+    width: 150px;
+height: 150px;
+    border-radius: 50%;
+   margin-left: 10px;
+   margin-right: 10px;
+   margin-top: 0px;
+   margin-bottom: 15px;
+   padding: 30px;
+}
+.div4 .ex-1{
+width: 95%;
+    background-color:rgba(240, 248, 255, 0.781);
+  margin: 15px auto;
+  border-left: 3px solid rgb(64, 119, 238);
+   border-radius: 15px;
+}
+.div5 .contact-h2{
+
+     margin-top:5px ;
+margin-left: 15px;
+margin-bottom: 20px;
+color: aliceblue;
+}
+.div5{
+margin:0px auto 15px;
+padding:30px 0px;
+border-radius: 25px;
+background-color: rgb(24, 73, 123);
+width: 50%;
+}
+#color{
+    margin:0px 15px ;
+border: 0;
+    border-top: 1px solid rgb(78, 122, 165)
+}
+.div5-a{
+
+margin: 0px 30px ;
+
+
+}
+.div5 .dis-ankor{
+
+padding: 15px;
+
+}
+#end{
+    color:rgb(114, 186, 233);
+}
+.div6{
+    text-align: center;
+    margin:0px auto 15px;
+    width: 50%;
+padding:30px 0px;
+border-radius: 25px;
+    background-color: rgb(7, 26, 53);
+}
+.div6 p{
+    color: aliceblue;
+}
